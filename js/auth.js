@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
         user.intentos = (user.intentos || 0) + 1;
         claveInput.value = ""; // borramos la contraseña
 
-        // Si se equivoca 3 veces, bloqueamos la cuenta
+        // Si se equivoca 3 veces, bloqueamos la cuenta pero primero debemos crear la cuenta 
         if (user.intentos >= 3) {
           user.bloqueado = true;
           setUsuarios(usuarios);
